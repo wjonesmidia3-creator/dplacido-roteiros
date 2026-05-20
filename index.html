@@ -1,0 +1,1224 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roteiros · Dra. Luciana D`Placido</title>
+<meta name="description" content="40 roteiros de Reels organizados em 11 blocos temáticos. Ferramenta de execução.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300..900;1,300..600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0a0a;
+  --bg-deep:#050505;
+  --bg-elevated:#111111;
+  --bg-card:#131313;
+  --bg-card-hover:#171717;
+  --text:#f5f5f5;
+  --text-dim:rgba(245,245,245,.62);
+  --text-mute:rgba(245,245,245,.42);
+  --text-faint:rgba(245,245,245,.22);
+  --line:rgba(245,245,245,.10);
+  --line-soft:rgba(245,245,245,.05);
+  --accent:#ed5860;
+  --accent-soft:#f37a7f;
+  --green:#5dd39e;
+  --green-soft:rgba(93,211,158,.18);
+  --purple:#7a5cac;
+  --sans:'Inter', system-ui, -apple-system, sans-serif;
+  --max:1280px;
+  --gutter:clamp(20px,4vw,56px);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--bg)}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--sans);
+  font-size:15.5px;
+  line-height:1.55;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+input,textarea,select{font:inherit;color:inherit;background:none;border:0;outline:none}
+::selection{background:var(--accent);color:var(--bg)}
+
+h1,h2,h3,h4{margin:0;font-family:var(--sans);font-weight:900;letter-spacing:-.02em}
+h1{font-size:clamp(36px,5vw,56px);line-height:1;letter-spacing:-.03em;text-transform:uppercase}
+h2{font-size:clamp(22px,2.6vw,28px);line-height:1.15;text-transform:uppercase;letter-spacing:-.02em}
+h3{font-size:20px;line-height:1.2;letter-spacing:-.015em}
+h4{font-size:16px;line-height:1.3;font-weight:700;letter-spacing:-.005em}
+p{margin:0 0 .9em}p:last-child{margin-bottom:0}
+
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+
+/* ============== HEADER ============== */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(10,10,10,.92);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px var(--gutter);max-width:var(--max);margin:0 auto;gap:20px;
+}
+.brand{
+  display:flex;align-items:center;gap:14px;
+  font-size:11px;font-weight:600;letter-spacing:.34em;text-transform:uppercase;
+  color:var(--text-dim);
+}
+.brand-mark{
+  width:32px;height:32px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--purple));
+  display:flex;align-items:center;justify-content:center;
+  font-family:Georgia,serif;font-style:italic;font-size:18px;font-weight:700;
+  color:var(--bg);letter-spacing:-.02em;
+}
+.topbar-meta{
+  font-size:11px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;
+  color:var(--text-mute);
+}
+
+/* ============== HERO ============== */
+.hero{padding:48px 0 36px;border-bottom:1px solid var(--line-soft)}
+.hero h1{margin-bottom:12px}
+.hero h1 em{font-style:italic;font-weight:300;color:var(--accent)}
+.hero p{color:var(--text-dim);max-width:54ch;font-size:16px}
+
+/* ============== TRENDS 2026 ============== */
+.trends-section{padding:48px 0 32px;border-bottom:1px solid var(--line-soft)}
+.trends-head{margin-bottom:24px;display:flex;align-items:baseline;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.trends-head-left{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.trends-eyebrow{
+  font-size:11px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;
+  color:var(--accent-soft);
+}
+.trends-title{
+  font-size:24px;font-weight:900;letter-spacing:-.02em;text-transform:uppercase;
+  line-height:1.1;
+}
+.trends-sub{
+  color:var(--text-dim);font-size:14.5px;max-width:64ch;margin-bottom:24px;line-height:1.6;
+}
+.trends-toggle{
+  font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--text-mute);padding:6px 12px;border-radius:6px;border:1px solid var(--line);
+  transition:all .15s;
+}
+.trends-toggle:hover{color:var(--text);border-color:var(--text-faint)}
+
+.trends-grid{
+  display:grid;gap:14px;grid-template-columns:1fr;
+}
+@media(min-width:780px){.trends-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.trends-grid{grid-template-columns:1fr 1fr 1fr}}
+
+.trend-card{
+  background:linear-gradient(135deg,rgba(122,92,172,.07),rgba(237,88,96,.04));
+  border:1px solid var(--line);border-radius:14px;
+  padding:18px 18px 16px;
+  display:flex;flex-direction:column;gap:10px;
+  transition:border .15s;
+}
+.trend-card:hover{border-color:rgba(237,88,96,.32)}
+.trend-icon{font-size:22px;line-height:1}
+.trend-card-title{
+  font-size:15px;font-weight:800;letter-spacing:-.005em;color:var(--text);
+  text-transform:uppercase;line-height:1.2;
+}
+.trend-card-summary{
+  font-size:13.5px;color:var(--text-dim);line-height:1.55;
+  flex:1;
+}
+.trend-keys{
+  display:flex;flex-wrap:wrap;gap:5px;margin-top:4px;
+}
+.trend-key{
+  font-size:10.5px;font-weight:600;letter-spacing:.04em;
+  padding:3px 8px;border-radius:5px;
+  background:rgba(245,245,245,.06);color:var(--text-dim);
+  border:1px solid var(--line-soft);
+}
+.trends-collapsed .trends-grid{display:none}
+.trends-collapsed .trends-sub{display:none}
+
+/* ============== EDITABLE ============== */
+.editable{
+  position:relative;
+  border-radius:6px;
+  transition:background .15s, outline .15s;
+  cursor:text;
+  outline:1px dashed transparent;
+  outline-offset:3px;
+}
+.editable:hover{outline-color:var(--text-faint)}
+.editable:focus{
+  outline:1px solid var(--accent);
+  outline-offset:3px;
+  background:rgba(237,88,96,.04);
+}
+.edit-hint{
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--text-mute);
+  padding:5px 10px;border-radius:6px;
+  background:var(--bg-elevated);border:1px solid var(--line);
+  margin-bottom:14px;
+}
+.edit-hint svg{width:12px;height:12px}
+.edited-badge{
+  font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent-soft);
+  padding:2px 6px;border-radius:4px;
+  background:rgba(237,88,96,.10);
+  vertical-align:middle;margin-left:8px;
+}
+.reset-btn{
+  font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--text-mute);padding:6px 10px;border-radius:6px;
+  border:1px solid var(--line);transition:all .15s;
+}
+.reset-btn:hover{color:var(--accent);border-color:var(--accent)}
+
+/* ============== PROGRESS ============== */
+.progress-wrap{padding:32px 0 24px}
+.progress-stats{
+  display:flex;align-items:baseline;justify-content:space-between;
+  gap:16px;margin-bottom:14px;flex-wrap:wrap;
+}
+.progress-stats-left{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.progress-num{
+  font-family:var(--sans);font-weight:900;font-size:38px;line-height:1;
+  letter-spacing:-.03em;color:var(--text);
+}
+.progress-num em{color:var(--accent);font-style:normal}
+.progress-label{
+  font-size:11px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;
+  color:var(--text-mute);
+}
+.progress-pct{
+  font-size:13px;font-weight:600;color:var(--text-dim);
+  letter-spacing:.04em;
+}
+.progress-bar{
+  width:100%;height:6px;background:var(--bg-elevated);border-radius:3px;overflow:hidden;
+}
+.progress-fill{
+  height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-soft));
+  border-radius:3px;transition:width .4s cubic-bezier(.22,.61,.36,1);
+}
+
+/* ============== FILTERS ============== */
+.filters{
+  padding:24px 0 16px;border-top:1px solid var(--line-soft);
+  display:flex;gap:14px;flex-wrap:wrap;align-items:center;
+}
+.search{
+  flex:1;min-width:240px;position:relative;
+  background:var(--bg-elevated);border:1px solid var(--line);
+  border-radius:10px;padding:11px 14px 11px 38px;
+  display:flex;align-items:center;transition:border .15s;
+}
+.search:focus-within{border-color:var(--accent)}
+.search svg{
+  position:absolute;left:13px;width:16px;height:16px;color:var(--text-mute);
+}
+.search input{
+  width:100%;font-size:14.5px;color:var(--text);
+}
+.search input::placeholder{color:var(--text-mute)}
+
+.filter-group{display:flex;gap:6px;flex-wrap:wrap}
+.chip{
+  font-size:12px;font-weight:600;letter-spacing:.06em;
+  padding:9px 14px;border-radius:8px;
+  background:var(--bg-elevated);color:var(--text-dim);
+  border:1px solid var(--line);
+  transition:all .15s;white-space:nowrap;
+}
+.chip:hover{color:var(--text);border-color:var(--text-faint)}
+.chip.active{
+  background:var(--accent);color:var(--bg);border-color:var(--accent);
+}
+
+.select{
+  font-size:13px;font-weight:500;
+  padding:10px 14px;padding-right:36px;
+  background:var(--bg-elevated);color:var(--text);
+  border:1px solid var(--line);border-radius:8px;
+  appearance:none;-webkit-appearance:none;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23a0a0a0' stroke-width='2'><polyline points='6 9 12 15 18 9'/></svg>");
+  background-repeat:no-repeat;background-position:right 12px center;
+  cursor:pointer;
+}
+.select:focus{border-color:var(--accent)}
+
+/* ============== BLOCO ============== */
+.blocos{padding:24px 0 120px}
+.bloco{margin-bottom:48px}
+.bloco-head{
+  display:flex;align-items:baseline;justify-content:space-between;
+  margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--line);
+  gap:18px;flex-wrap:wrap;
+}
+.bloco-head-left{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.bloco-icon{font-size:24px;line-height:1}
+.bloco-name{
+  font-size:18px;font-weight:800;letter-spacing:-.01em;
+  text-transform:uppercase;color:var(--text);
+}
+.bloco-count{
+  font-size:11px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--text-mute);
+}
+.bloco-count em{color:var(--green);font-style:normal;font-weight:700}
+
+.cards{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:780px){.cards{grid-template-columns:1fr 1fr;gap:14px}}
+@media(min-width:1100px){.cards{grid-template-columns:1fr 1fr 1fr}}
+
+.card{
+  position:relative;
+  background:var(--bg-card);border:1px solid var(--line);
+  border-radius:14px;padding:18px 18px 16px;
+  display:flex;gap:14px;align-items:flex-start;
+  transition:border .15s, background .15s, transform .15s;
+  cursor:pointer;text-align:left;width:100%;
+}
+.card:hover{
+  background:var(--bg-card-hover);border-color:var(--text-faint);
+  transform:translateY(-1px);
+}
+.card.done{opacity:.58}
+.card.done:hover{opacity:.85}
+.card-body{flex:1;min-width:0}
+.card-top{
+  display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;
+}
+.card-duracao{
+  font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+  padding:3px 8px;border-radius:4px;
+}
+.card-duracao.curto{background:rgba(122,92,172,.18);color:#b59cda}
+.card-duracao.medio{background:rgba(237,88,96,.16);color:var(--accent-soft)}
+.card-segundos{
+  font-size:10.5px;font-weight:600;letter-spacing:.14em;
+  color:var(--text-mute);text-transform:uppercase;
+}
+.card-done-badge{
+  font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  padding:3px 8px;border-radius:4px;
+  background:var(--green-soft);color:var(--green);
+  display:inline-flex;align-items:center;gap:5px;
+}
+.card-titulo{
+  font-size:16px;font-weight:700;letter-spacing:-.01em;
+  color:var(--text);margin-bottom:6px;line-height:1.25;
+}
+.card-hook{
+  font-size:13px;color:var(--text-dim);line-height:1.5;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+}
+.card.done .card-titulo{text-decoration:line-through;text-decoration-color:var(--text-faint)}
+
+/* Checkbox */
+.check{
+  flex-shrink:0;width:24px;height:24px;border-radius:7px;
+  border:1.5px solid var(--text-faint);background:transparent;
+  display:flex;align-items:center;justify-content:center;
+  cursor:pointer;transition:all .15s;margin-top:2px;
+}
+.check:hover{border-color:var(--accent)}
+.check.checked{
+  background:var(--green);border-color:var(--green);
+}
+.check svg{width:14px;height:14px;color:var(--bg);opacity:0;transform:scale(.5);transition:all .18s}
+.check.checked svg{opacity:1;transform:scale(1)}
+
+/* Empty state */
+.empty{
+  text-align:center;padding:80px 24px;color:var(--text-mute);
+  font-size:14px;
+}
+.empty strong{color:var(--text-dim);font-weight:600;display:block;margin-bottom:8px;font-size:16px}
+
+/* ============== DRAWER ============== */
+.scrim{
+  position:fixed;inset:0;z-index:80;
+  background:rgba(0,0,0,.6);backdrop-filter:blur(4px);
+  opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.scrim.open{opacity:1;pointer-events:auto}
+
+.drawer{
+  position:fixed;top:0;right:0;bottom:0;z-index:90;
+  width:min(560px,100%);
+  background:var(--bg-deep);
+  border-left:1px solid var(--line);
+  transform:translateX(100%);
+  transition:transform .32s cubic-bezier(.22,.61,.36,1);
+  display:flex;flex-direction:column;
+  overflow:hidden;
+}
+.drawer.open{transform:none}
+
+.drawer-head{
+  padding:20px 24px 14px;border-bottom:1px solid var(--line);
+  flex-shrink:0;
+}
+.drawer-head-top{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:14px;margin-bottom:14px;
+}
+.drawer-bloco{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--text-dim);
+}
+.drawer-close{
+  width:36px;height:36px;border-radius:8px;
+  background:var(--bg-elevated);border:1px solid var(--line);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--text-dim);transition:all .15s;flex-shrink:0;
+}
+.drawer-close:hover{background:var(--bg-card);color:var(--text)}
+.drawer-titulo{
+  font-size:24px;font-weight:800;letter-spacing:-.02em;
+  line-height:1.15;color:var(--text);margin-bottom:10px;
+}
+.drawer-meta{
+  display:flex;gap:10px;align-items:center;flex-wrap:wrap;
+}
+
+.drawer-body{
+  flex:1;overflow-y:auto;padding:24px;
+  -webkit-overflow-scrolling:touch;
+}
+
+.section-label{
+  font-size:10.5px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;
+  color:var(--text-mute);margin-bottom:10px;
+}
+.hook-box{
+  background:linear-gradient(135deg,rgba(237,88,96,.10),rgba(122,92,172,.06));
+  border:1px solid rgba(237,88,96,.22);
+  border-radius:12px;padding:18px 20px;margin-bottom:24px;
+}
+.hook-box .section-label{color:var(--accent-soft);margin-bottom:8px}
+.hook-text{
+  font-size:18px;font-weight:600;line-height:1.4;
+  letter-spacing:-.01em;color:var(--text);
+}
+
+.desenvolvimento{margin-bottom:24px}
+.desenvolvimento p{
+  font-size:15px;color:var(--text);line-height:1.65;margin:0;
+}
+
+.cta-box{
+  background:var(--bg-elevated);border:1px solid var(--line);
+  border-left:3px solid var(--accent);
+  border-radius:8px;padding:14px 18px;margin-bottom:28px;
+}
+.cta-box .section-label{margin-bottom:6px}
+.cta-text{
+  font-size:14px;color:var(--text);line-height:1.5;font-weight:500;font-style:italic;
+}
+
+.field{margin-bottom:18px}
+.field label{
+  display:block;font-size:10.5px;font-weight:700;letter-spacing:.28em;
+  text-transform:uppercase;color:var(--text-mute);margin-bottom:8px;
+}
+.input-text, .input-area{
+  width:100%;background:var(--bg-elevated);border:1px solid var(--line);
+  border-radius:8px;padding:11px 14px;font-size:14px;color:var(--text);
+  transition:border .15s;
+}
+.input-text:focus, .input-area:focus{border-color:var(--accent)}
+.input-area{min-height:80px;resize:vertical;line-height:1.5}
+.input-text::placeholder, .input-area::placeholder{color:var(--text-faint)}
+
+.save-indicator{
+  font-size:11px;color:var(--green);font-weight:500;
+  display:inline-flex;align-items:center;gap:5px;
+  opacity:0;transition:opacity .2s;margin-left:8px;
+}
+.save-indicator.show{opacity:1}
+
+.field-link{
+  display:flex;align-items:center;gap:8px;
+  background:var(--bg-elevated);border:1px solid var(--line);
+  border-radius:8px;padding:11px 14px;font-size:13.5px;color:var(--text-dim);
+  transition:all .15s;
+}
+.field-link:hover{background:var(--bg-card);color:var(--text)}
+.field-link svg{width:14px;height:14px;flex-shrink:0}
+
+.drawer-foot{
+  padding:18px 24px;border-top:1px solid var(--line);
+  display:flex;gap:10px;flex-shrink:0;background:var(--bg-deep);
+}
+.btn{
+  padding:12px 18px;border-radius:10px;font-size:13px;font-weight:700;
+  letter-spacing:.06em;text-transform:uppercase;
+  transition:all .15s;display:inline-flex;align-items:center;justify-content:center;
+  gap:8px;border:1px solid transparent;
+}
+.btn-primary{background:var(--text);color:var(--bg);flex:1}
+.btn-primary:hover{background:var(--accent);color:var(--bg)}
+.btn-primary.copied{background:var(--green);color:var(--bg)}
+.btn-ghost{
+  background:transparent;border-color:var(--line);color:var(--text-dim);
+}
+.btn-ghost:hover{background:var(--bg-elevated);color:var(--text);border-color:var(--text-faint)}
+.btn-ghost.done{
+  background:var(--green-soft);border-color:rgba(93,211,158,.4);color:var(--green);
+}
+.btn svg{width:15px;height:15px}
+
+/* ============== RESPONSIVE ============== */
+@media(max-width:640px){
+  .topbar-meta{display:none}
+  .hero{padding:36px 0 28px}
+  .progress-wrap{padding:24px 0 16px}
+  .progress-num{font-size:32px}
+  .filters{gap:10px}
+  .search{min-width:0;width:100%;flex:initial}
+  .drawer{width:100%}
+  .drawer-head{padding:16px 18px 12px}
+  .drawer-body{padding:18px}
+  .drawer-foot{padding:14px 18px}
+  .drawer-titulo{font-size:20px}
+  .hook-text{font-size:16px}
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-mark">L</div>
+      <span>Dra. Luciana · Roteiros</span>
+    </div>
+    <div class="topbar-meta">Reels · TikTok · Conteúdo Orgânico</div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <h1>Roteiros <em>40</em></h1>
+    <p>11 blocos temáticos. Hooks do cotidiano que viralizam. Marca quando gravar, salva referência, copia o roteiro pronto.</p>
+  </div>
+</section>
+
+<!-- TRENDS 2026 -->
+<section class="trends-section" id="trends-section">
+  <div class="wrap">
+    <div class="trends-head">
+      <div class="trends-head-left">
+        <span class="trends-eyebrow">Intel · Brasil 2026</span>
+      </div>
+      <button class="trends-toggle" id="trends-toggle">Recolher</button>
+    </div>
+    <h2 class="trends-title editable" data-edit="trends.headline">O que tá no topo da conversa.</h2>
+    <p class="trends-sub editable" data-edit="trends.intro">Cinco grandes movimentos dominam o feed brasileiro em 2026 — todos com gancho direto pra saúde bucal. Use como base pra escolher os próximos roteiros a gravar. Clica em qualquer texto pra editar.</p>
+    <div class="trends-grid" id="trends-grid"></div>
+  </div>
+</section>
+
+<!-- PROGRESS -->
+<section class="wrap">
+  <div class="progress-wrap">
+    <div class="progress-stats">
+      <div class="progress-stats-left">
+        <div class="progress-num"><em id="stat-done">0</em>/<span id="stat-total">32</span></div>
+        <div class="progress-label">gravados</div>
+      </div>
+      <div class="progress-pct" id="stat-pct">0%</div>
+    </div>
+    <div class="progress-bar"><div class="progress-fill" id="stat-fill" style="width:0%"></div></div>
+  </div>
+
+  <!-- FILTERS -->
+  <div class="filters">
+    <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input id="search" type="text" placeholder="Buscar por título, hook ou conteúdo…" autocomplete="off">
+    </div>
+    <div class="filter-group" id="status-filter">
+      <button class="chip active" data-status="todos">Todos</button>
+      <button class="chip" data-status="pendentes">Pendentes</button>
+      <button class="chip" data-status="gravados">Gravados</button>
+    </div>
+    <select class="select" id="bloco-filter">
+      <option value="todos">Todos os blocos</option>
+    </select>
+  </div>
+</section>
+
+<!-- BLOCOS -->
+<main class="wrap">
+  <div class="blocos" id="blocos"></div>
+</main>
+
+<!-- DRAWER -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <header class="drawer-head">
+    <div class="drawer-head-top">
+      <div class="drawer-bloco" id="d-bloco"></div>
+      <button class="drawer-close" id="d-close" aria-label="Fechar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <h2 class="drawer-titulo editable" id="d-titulo" data-edit="roteiro.titulo"></h2>
+    <div class="drawer-meta" id="d-meta"></div>
+  </header>
+
+  <div class="drawer-body">
+    <div class="edit-hint">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+      <span>Clica em qualquer texto pra editar · <button id="d-reset" class="reset-btn" style="margin-left:6px">Restaurar original</button></span>
+    </div>
+
+    <div class="hook-box">
+      <div class="section-label">Hook · 0-3s</div>
+      <div class="hook-text editable" id="d-hook" data-edit="roteiro.hook"></div>
+    </div>
+
+    <div class="desenvolvimento">
+      <div class="section-label">Desenvolvimento</div>
+      <p class="editable" id="d-desenvolvimento" data-edit="roteiro.desenvolvimento"></p>
+    </div>
+
+    <div class="cta-box">
+      <div class="section-label">CTA</div>
+      <div class="cta-text editable" id="d-cta" data-edit="roteiro.cta"></div>
+    </div>
+
+    <div class="field">
+      <label>Referência / Fonte <span class="save-indicator" id="ref-saved">✓ salvo</span></label>
+      <textarea class="input-area" id="d-ref" placeholder="Link de matéria, estudo, pauta de inspiração…"></textarea>
+    </div>
+
+    <div class="field">
+      <label>Link do post publicado <span class="save-indicator" id="link-saved">✓ salvo</span></label>
+      <input class="input-text" id="d-link" type="url" placeholder="https://instagram.com/...">
+      <a href="#" id="d-link-open" class="field-link" style="margin-top:8px;display:none">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+        <span id="d-link-text">Abrir post</span>
+      </a>
+    </div>
+  </div>
+
+  <footer class="drawer-foot">
+    <button class="btn btn-primary" id="d-copy">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+      <span id="d-copy-text">Copiar roteiro</span>
+    </button>
+    <button class="btn btn-ghost" id="d-toggle">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>
+      <span id="d-toggle-text">Marcar gravado</span>
+    </button>
+  </footer>
+</aside>
+
+<script>
+// ============== TRENDS DATA ==============
+const trends2026 = [
+  {
+    id: 't1', icon: '💉',
+    title: 'Ozempic pós-patente',
+    summary: 'Patente expira em 20/mar/2026. Genéricos chegam, mercado triplica. "Ozempic natural" viralizou — glucomanana, psyllium, alimentos GLP-1. Mounjaro firma como segunda onda.',
+    keys: ['Ozempic', 'Mounjaro', 'GLP-1', 'Ozempic natural', 'glucomanana', 'psyllium']
+  },
+  {
+    id: 't2', icon: '🦴',
+    title: 'Looksmaxxing (+376%)',
+    summary: 'Trend masculina explodiu em 2026. Mewing, mouth taping, mastic gum, bone smashing. Estudo canadense alertou: mouth taping é perigoso em apneicos. Médicos em pânico.',
+    keys: ['mewing', 'mouth taping', 'mastic gum', 'jawline', 'bone smashing', 'apneia']
+  },
+  {
+    id: 't3', icon: '🧬',
+    title: 'Biohacking & Wearables',
+    summary: 'Wearables saltaram de 16% (2025) pra 53% (2026) no Brasil. Sincronização circadiana, óculos blue-blocker, fotobiomodulação (luz vermelha), câmara hiperbárica saíram do nicho.',
+    keys: ['wearables', 'circadiano', 'luz vermelha', 'biohacking', 'desenvelhecimento', 'epigenética']
+  },
+  {
+    id: 't4', icon: '🧠',
+    title: 'Wellness regulado',
+    summary: 'Mercado brasileiro: US$ 96 bi. Foco mudou pra eixo intestino-boca-cérebro. Fibra alimentar subiu 43,8% nas buscas. Saúde mental como pilar central — burnout em millennials e Gen Z.',
+    keys: ['microbioma', 'fibra', 'saúde mental', 'burnout', 'intestino-cérebro', 'longevidade']
+  },
+  {
+    id: 't5', icon: '😴',
+    title: 'Sono como longevidade',
+    summary: 'Resmed Mar/2026: 84% dos brasileiros já entendem qualidade do sono = vida longa. 39% monitoram em wearable. "Sono percebido" superou "número de horas". Apneia e bruxismo no centro.',
+    keys: ['apneia', 'bruxismo', 'sono profundo', 'wearable', 'ATM', 'respiração noturna']
+  },
+  {
+    id: 't6', icon: '💪',
+    title: 'Boom fitness (+50%)',
+    summary: 'Academias e alunos cresceram 50% no Brasil em 2025-26. Driver: longevidade + Ozempic + autoestima. Creatina, jejum e pré-treino são os 3 temas mais debatidos no TikTok BR.',
+    keys: ['creatina', 'jejum intermitente', 'pré-treino', 'whey', 'academia', 'Smart Fit']
+  },
+  {
+    id: 't7', icon: '📱',
+    title: 'TikTok: instinto único',
+    summary: 'Relatório oficial TikTok LATAM 2026: vence quem entrega autenticidade + curiosidade. Trends viralizando: "Será que sou?", "26 goals for 2026", anti-doomscroll, conteúdo real > script.',
+    keys: ['autenticidade', 'curiosidade', 'fora do script', '26 goals', 'anti-doomscroll', 'realidade']
+  }
+];
+
+// ============== STATE ==============
+const STORAGE_KEY = 'dplacido-roteiros-v1';
+const EDITS_KEY = 'dplacido-roteiros-edits-v1';
+let roteiros = [];
+let state = {
+  search: '',
+  status: 'todos',
+  bloco: 'todos',
+  openId: null,
+  trendsCollapsed: false
+};
+let store = loadStore();
+let edits = loadEdits();
+
+function loadStore(){
+  try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); }
+  catch { return {}; }
+}
+function saveStore(){
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(store));
+}
+function rec(id){
+  if (!store[id]) store[id] = { gravado:false, dataGravacao:null, ref:'', linkPostado:'' };
+  return store[id];
+}
+
+function loadEdits(){
+  try { return JSON.parse(localStorage.getItem(EDITS_KEY) || '{}'); }
+  catch { return {}; }
+}
+function saveEdits(){
+  localStorage.setItem(EDITS_KEY, JSON.stringify(edits));
+}
+// Get effective value: edit override > original
+function field(scope, id, key, original){
+  return edits[scope]?.[id]?.[key] ?? original;
+}
+function setField(scope, id, key, value){
+  if (!edits[scope]) edits[scope] = {};
+  if (!edits[scope][id]) edits[scope][id] = {};
+  edits[scope][id][key] = value;
+  saveEdits();
+}
+function resetRoteiro(id){
+  if (edits.roteiro && edits.roteiro[id]) {
+    delete edits.roteiro[id];
+    saveEdits();
+  }
+}
+function isEdited(scope, id){
+  return !!(edits[scope] && edits[scope][id] && Object.keys(edits[scope][id]).length);
+}
+
+// ============== INIT ==============
+fetch('roteiros.json')
+  .then(r => r.json())
+  .then(data => {
+    roteiros = data;
+    renderTrends();
+    applyTrendsHeadlineEdits();
+    populateBlocoFilter();
+    render();
+    bindEvents();
+    bindEditableElements();
+    initDrawerEditables();
+  })
+  .catch(err => {
+    document.getElementById('blocos').innerHTML =
+      '<div class="empty"><strong>Erro ao carregar roteiros.</strong>Confere se o arquivo roteiros.json está no mesmo diretório.</div>';
+    console.error(err);
+  });
+
+// ============== TRENDS RENDER ==============
+function renderTrends(){
+  const root = document.getElementById('trends-grid');
+  root.innerHTML = trends2026.map(t => {
+    const editedT = isEdited('trend', t.id) ? '<span class="edited-badge">Editado</span>' : '';
+    return `
+      <div class="trend-card" data-trend-id="${t.id}">
+        <span class="trend-icon">${t.icon}</span>
+        <h3 class="trend-card-title editable" data-edit="trend.title" data-trend-id="${t.id}">${escapeHtml(field('trend', t.id, 'title', t.title))}${editedT}</h3>
+        <p class="trend-card-summary editable" data-edit="trend.summary" data-trend-id="${t.id}">${escapeHtml(field('trend', t.id, 'summary', t.summary))}</p>
+        <div class="trend-keys">
+          ${t.keys.map(k => `<span class="trend-key">${escapeHtml(k)}</span>`).join('')}
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function applyTrendsHeadlineEdits(){
+  const headlineEl = document.querySelector('[data-edit="trends.headline"]');
+  const introEl = document.querySelector('[data-edit="trends.intro"]');
+  if (edits.trends?.headline) headlineEl.textContent = edits.trends.headline;
+  if (edits.trends?.intro) introEl.textContent = edits.trends.intro;
+}
+
+function populateBlocoFilter(){
+  const blocos = [...new Set(roteiros.map(r => r.bloco))];
+  const sel = document.getElementById('bloco-filter');
+  blocos.forEach(b => {
+    const opt = document.createElement('option');
+    opt.value = b;
+    const ic = roteiros.find(r => r.bloco === b)?.blocoIcon || '';
+    opt.textContent = `${ic} ${b}`;
+    sel.appendChild(opt);
+  });
+}
+
+// ============== RENDER ==============
+function render(){
+  const filtered = filterRoteiros();
+  const grouped = groupByBloco(filtered);
+  renderBlocos(grouped);
+  renderProgress();
+}
+
+function filterRoteiros(){
+  const q = state.search.toLowerCase().trim();
+  return roteiros.filter(r => {
+    if (state.bloco !== 'todos' && r.bloco !== state.bloco) return false;
+    const isGravado = rec(r.id).gravado;
+    if (state.status === 'pendentes' && isGravado) return false;
+    if (state.status === 'gravados' && !isGravado) return false;
+    if (q) {
+      // Search across edited values
+      const titulo = field('roteiro', r.id, 'titulo', r.titulo);
+      const hook = field('roteiro', r.id, 'hook', r.hook);
+      const dev = field('roteiro', r.id, 'desenvolvimento', r.desenvolvimento);
+      const cta = field('roteiro', r.id, 'cta', r.cta);
+      const hay = (titulo + ' ' + hook + ' ' + dev + ' ' + cta).toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+}
+
+function groupByBloco(list){
+  const map = new Map();
+  for (const r of list) {
+    if (!map.has(r.bloco)) map.set(r.bloco, []);
+    map.get(r.bloco).push(r);
+  }
+  return [...map.entries()].sort((a, b) => a[1][0].id - b[1][0].id);
+}
+
+function renderBlocos(grouped){
+  const root = document.getElementById('blocos');
+  if (grouped.length === 0) {
+    root.innerHTML = '<div class="empty"><strong>Nenhum roteiro encontrado.</strong>Limpa os filtros pra ver tudo de novo.</div>';
+    return;
+  }
+  root.innerHTML = grouped.map(([bloco, items]) => {
+    const icon = items[0].blocoIcon;
+    const totalBloco = roteiros.filter(r => r.bloco === bloco).length;
+    const doneBloco = roteiros.filter(r => r.bloco === bloco && rec(r.id).gravado).length;
+    return `
+      <section class="bloco">
+        <div class="bloco-head">
+          <div class="bloco-head-left">
+            <span class="bloco-icon">${icon}</span>
+            <h2 class="bloco-name">${escapeHtml(bloco)}</h2>
+          </div>
+          <div class="bloco-count"><em>${doneBloco}</em>/${totalBloco} gravados</div>
+        </div>
+        <div class="cards">
+          ${items.map(renderCard).join('')}
+        </div>
+      </section>
+    `;
+  }).join('');
+
+  // Bind card events
+  root.querySelectorAll('.card').forEach(el => {
+    const id = +el.dataset.id;
+    el.addEventListener('click', e => {
+      if (e.target.closest('.check')) return;
+      openDrawer(id);
+    });
+    el.querySelector('.check').addEventListener('click', e => {
+      e.stopPropagation();
+      toggleGravado(id);
+    });
+  });
+}
+
+function renderCard(r){
+  const s = rec(r.id);
+  const titulo = field('roteiro', r.id, 'titulo', r.titulo);
+  const hook = field('roteiro', r.id, 'hook', r.hook);
+  const hookShort = hook.length > 90 ? hook.slice(0, 90) + '…' : hook;
+  const dataBadge = s.gravado && s.dataGravacao ? formatBadgeDate(s.dataGravacao) : '';
+  const editedTag = isEdited('roteiro', r.id) ? '<span class="edited-badge">Editado</span>' : '';
+  return `
+    <button class="card ${s.gravado ? 'done' : ''}" data-id="${r.id}">
+      <div class="check ${s.gravado ? 'checked' : ''}" role="checkbox" aria-checked="${s.gravado}">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="card-duracao ${r.duracao}">${r.duracao}</span>
+          <span class="card-segundos">${r.duracaoSegundos}s</span>
+          ${dataBadge ? `<span class="card-done-badge">✓ ${dataBadge}</span>` : ''}
+          ${editedTag}
+        </div>
+        <div class="card-titulo">${escapeHtml(titulo)}</div>
+        <div class="card-hook">${escapeHtml(hookShort)}</div>
+      </div>
+    </button>
+  `;
+}
+
+function renderProgress(){
+  const total = roteiros.length;
+  const done = roteiros.filter(r => rec(r.id).gravado).length;
+  const pct = total === 0 ? 0 : Math.round((done / total) * 100);
+  document.getElementById('stat-done').textContent = done;
+  document.getElementById('stat-total').textContent = total;
+  document.getElementById('stat-pct').textContent = pct + '%';
+  document.getElementById('stat-fill').style.width = pct + '%';
+}
+
+// ============== TOGGLE GRAVADO ==============
+function toggleGravado(id){
+  const s = rec(id);
+  s.gravado = !s.gravado;
+  s.dataGravacao = s.gravado ? new Date().toISOString() : null;
+  saveStore();
+  render();
+  if (state.openId === id) updateDrawerToggleBtn();
+}
+
+// ============== DRAWER ==============
+function openDrawer(id){
+  state.openId = id;
+  const r = roteiros.find(x => x.id === id);
+  if (!r) return;
+  const s = rec(id);
+
+  document.getElementById('d-bloco').textContent = `${r.blocoIcon}  ${r.bloco}`;
+  document.getElementById('d-titulo').textContent = field('roteiro', id, 'titulo', r.titulo);
+  document.getElementById('d-meta').innerHTML = `
+    <span class="card-duracao ${r.duracao}">${r.duracao}</span>
+    <span class="card-segundos">${r.duracaoSegundos}s</span>
+    ${s.gravado && s.dataGravacao ? `<span class="card-done-badge">✓ Gravado em ${formatBadgeDate(s.dataGravacao)}</span>` : ''}
+    ${isEdited('roteiro', id) ? `<span class="edited-badge">Editado</span>` : ''}
+  `;
+  document.getElementById('d-hook').textContent = field('roteiro', id, 'hook', r.hook);
+  document.getElementById('d-desenvolvimento').textContent = field('roteiro', id, 'desenvolvimento', r.desenvolvimento);
+  document.getElementById('d-cta').textContent = field('roteiro', id, 'cta', r.cta);
+  document.getElementById('d-ref').value = s.ref || '';
+  document.getElementById('d-link').value = s.linkPostado || '';
+
+  updateLinkPreview(s.linkPostado);
+  updateDrawerToggleBtn();
+
+  document.getElementById('scrim').classList.add('open');
+  document.getElementById('drawer').classList.add('open');
+  document.getElementById('drawer').setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeDrawer(){
+  state.openId = null;
+  document.getElementById('scrim').classList.remove('open');
+  document.getElementById('drawer').classList.remove('open');
+  document.getElementById('drawer').setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+
+function updateDrawerToggleBtn(){
+  const id = state.openId;
+  if (!id) return;
+  const s = rec(id);
+  const btn = document.getElementById('d-toggle');
+  const txt = document.getElementById('d-toggle-text');
+  if (s.gravado) {
+    btn.classList.add('done');
+    txt.textContent = 'Desmarcar';
+  } else {
+    btn.classList.remove('done');
+    txt.textContent = 'Marcar gravado';
+  }
+}
+
+function updateLinkPreview(url){
+  const el = document.getElementById('d-link-open');
+  if (url && /^https?:\/\//i.test(url)) {
+    el.style.display = 'inline-flex';
+    el.href = url;
+    el.target = '_blank';
+    el.rel = 'noopener';
+    try {
+      const u = new URL(url);
+      document.getElementById('d-link-text').textContent = 'Abrir post em ' + u.hostname.replace('www.', '');
+    } catch {
+      document.getElementById('d-link-text').textContent = 'Abrir post';
+    }
+  } else {
+    el.style.display = 'none';
+  }
+}
+
+// ============== COPY ==============
+function copyRoteiro(){
+  const r = roteiros.find(x => x.id === state.openId);
+  if (!r) return;
+  const hook = field('roteiro', r.id, 'hook', r.hook);
+  const dev = field('roteiro', r.id, 'desenvolvimento', r.desenvolvimento);
+  const cta = field('roteiro', r.id, 'cta', r.cta);
+  const text =
+`HOOK (0-3s):
+${hook}
+
+DESENVOLVIMENTO:
+${dev}
+
+CTA:
+${cta}`;
+  navigator.clipboard.writeText(text).then(() => {
+    const btn = document.getElementById('d-copy');
+    const txt = document.getElementById('d-copy-text');
+    btn.classList.add('copied');
+    txt.textContent = 'Copiado!';
+    setTimeout(() => {
+      btn.classList.remove('copied');
+      txt.textContent = 'Copiar roteiro';
+    }, 1800);
+  });
+}
+
+// ============== INLINE EDITING ==============
+function bindEditableElements(){
+  // Trends section: headline + intro
+  attachEditable(document.querySelector('[data-edit="trends.headline"]'), () => edits.trends?.headline || 'O que tá no topo da conversa.', (val) => {
+    if (!edits.trends) edits.trends = {};
+    edits.trends.headline = val;
+    saveEdits();
+  });
+  attachEditable(document.querySelector('[data-edit="trends.intro"]'), () => edits.trends?.intro || document.querySelector('[data-edit="trends.intro"]').textContent, (val) => {
+    if (!edits.trends) edits.trends = {};
+    edits.trends.intro = val;
+    saveEdits();
+  });
+
+  // Trend cards (rendered dynamically)
+  document.querySelectorAll('#trends-grid [data-edit]').forEach(el => {
+    const tid = el.dataset.trendId;
+    const key = el.dataset.edit.split('.')[1];
+    const original = trends2026.find(t => t.id === tid)[key];
+    attachEditable(el, () => field('trend', tid, key, original), (val) => {
+      setField('trend', tid, key, val);
+      renderTrends();
+      bindEditableElements();
+    });
+  });
+
+  // Trends toggle
+  const toggleBtn = document.getElementById('trends-toggle');
+  if (toggleBtn) {
+    toggleBtn.onclick = () => {
+      state.trendsCollapsed = !state.trendsCollapsed;
+      document.getElementById('trends-section').classList.toggle('trends-collapsed', state.trendsCollapsed);
+      toggleBtn.textContent = state.trendsCollapsed ? 'Expandir' : 'Recolher';
+    };
+  }
+}
+
+function attachEditable(el, getValue, onSave){
+  if (!el) return;
+  if (el.dataset.editable === '1') return; // already attached
+  el.dataset.editable = '1';
+  el.setAttribute('contenteditable', 'plaintext-only');
+  el.spellcheck = false;
+
+  // Handle Enter for h2/h3/h4 (titles): prevent newline, blur instead
+  if (/^H[1-6]$/.test(el.tagName) || el.dataset.singleline === '1') {
+    el.addEventListener('keydown', e => {
+      if (e.key === 'Enter') { e.preventDefault(); el.blur(); }
+    });
+  }
+
+  el.addEventListener('blur', () => {
+    const newVal = el.textContent.trim();
+    const oldVal = getValue();
+    if (newVal !== oldVal && newVal.length > 0) {
+      onSave(newVal);
+      flashSaveOn(el);
+    } else if (newVal.length === 0) {
+      // Restore if emptied
+      el.textContent = oldVal;
+    }
+  });
+}
+
+function flashSaveOn(el){
+  const tag = document.createElement('span');
+  tag.className = 'edited-badge';
+  tag.textContent = '✓ salvo';
+  tag.style.cssText = 'position:absolute;top:-6px;right:-6px;animation:fade 1.6s forwards;';
+  el.style.position = 'relative';
+  el.appendChild(tag);
+  setTimeout(() => tag.remove(), 1600);
+}
+
+// Drawer editable fields — attached ONCE on init
+function initDrawerEditables(){
+  const map = { titulo: 'd-titulo', hook: 'd-hook', desenvolvimento: 'd-desenvolvimento', cta: 'd-cta' };
+  Object.entries(map).forEach(([key, elId]) => {
+    const el = document.getElementById(elId);
+    el.setAttribute('contenteditable', 'plaintext-only');
+    el.spellcheck = false;
+    if (key === 'titulo') {
+      el.addEventListener('keydown', e => {
+        if (e.key === 'Enter') { e.preventDefault(); el.blur(); }
+      });
+    }
+    el.addEventListener('blur', () => {
+      if (state.openId === null) return;
+      const r = roteiros.find(x => x.id === state.openId);
+      if (!r) return;
+      const newVal = el.textContent.trim();
+      const original = r[key];
+      if (newVal.length === 0) {
+        el.textContent = field('roteiro', r.id, key, original);
+        return;
+      }
+      if (newVal === original) {
+        // Reverted to original — clean up override
+        if (edits.roteiro?.[r.id]?.[key] !== undefined) {
+          delete edits.roteiro[r.id][key];
+          if (Object.keys(edits.roteiro[r.id]).length === 0) delete edits.roteiro[r.id];
+          saveEdits();
+          updateDrawerMeta(r);
+          render();
+        }
+      } else if (newVal !== field('roteiro', r.id, key, original)) {
+        setField('roteiro', r.id, key, newVal);
+        flashSaveOn(el);
+        updateDrawerMeta(r);
+        render();
+      }
+    });
+  });
+}
+
+function updateDrawerMeta(r){
+  const s = rec(r.id);
+  document.getElementById('d-meta').innerHTML = `
+    <span class="card-duracao ${r.duracao}">${r.duracao}</span>
+    <span class="card-segundos">${r.duracaoSegundos}s</span>
+    ${s.gravado && s.dataGravacao ? `<span class="card-done-badge">✓ Gravado em ${formatBadgeDate(s.dataGravacao)}</span>` : ''}
+    ${isEdited('roteiro', r.id) ? `<span class="edited-badge">Editado</span>` : ''}
+  `;
+}
+
+function resetCurrentRoteiro(){
+  if (state.openId === null) return;
+  const r = roteiros.find(x => x.id === state.openId);
+  if (!r) return;
+  if (!isEdited('roteiro', r.id)) return;
+  if (!confirm('Restaurar texto original deste roteiro? As edições serão perdidas.')) return;
+  resetRoteiro(r.id);
+  // Re-open drawer to refresh
+  openDrawer(r.id);
+  render();
+}
+
+// ============== EVENTS ==============
+function bindEvents(){
+  document.getElementById('search').addEventListener('input', e => {
+    state.search = e.target.value;
+    render();
+  });
+  document.querySelectorAll('#status-filter .chip').forEach(c => {
+    c.addEventListener('click', () => {
+      document.querySelectorAll('#status-filter .chip').forEach(x => x.classList.remove('active'));
+      c.classList.add('active');
+      state.status = c.dataset.status;
+      render();
+    });
+  });
+  document.getElementById('bloco-filter').addEventListener('change', e => {
+    state.bloco = e.target.value;
+    render();
+  });
+  document.getElementById('d-close').addEventListener('click', closeDrawer);
+  document.getElementById('scrim').addEventListener('click', closeDrawer);
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && state.openId !== null) closeDrawer();
+  });
+  document.getElementById('d-copy').addEventListener('click', copyRoteiro);
+  document.getElementById('d-toggle').addEventListener('click', () => {
+    if (state.openId !== null) toggleGravado(state.openId);
+  });
+  document.getElementById('d-reset').addEventListener('click', resetCurrentRoteiro);
+
+  // Debounced ref/link save
+  let refTimer, linkTimer;
+  document.getElementById('d-ref').addEventListener('input', e => {
+    clearTimeout(refTimer);
+    refTimer = setTimeout(() => {
+      if (state.openId === null) return;
+      rec(state.openId).ref = e.target.value;
+      saveStore();
+      flashSave('ref-saved');
+    }, 500);
+  });
+  document.getElementById('d-link').addEventListener('input', e => {
+    clearTimeout(linkTimer);
+    linkTimer = setTimeout(() => {
+      if (state.openId === null) return;
+      rec(state.openId).linkPostado = e.target.value;
+      saveStore();
+      flashSave('link-saved');
+      updateLinkPreview(e.target.value);
+    }, 500);
+  });
+}
+
+function flashSave(id){
+  const el = document.getElementById(id);
+  el.classList.add('show');
+  setTimeout(() => el.classList.remove('show'), 1400);
+}
+
+// ============== HELPERS ==============
+function escapeHtml(s){
+  return String(s).replace(/[&<>"']/g, c => ({
+    '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+  }[c]));
+}
+function formatBadgeDate(iso){
+  const d = new Date(iso);
+  return String(d.getDate()).padStart(2, '0') + '/' + String(d.getMonth() + 1).padStart(2, '0');
+}
+</script>
+
+</body>
+</html>
